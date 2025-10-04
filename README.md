@@ -1,0 +1,1 @@
+# crypto-wordpress-publisher
